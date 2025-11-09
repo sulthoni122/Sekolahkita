@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-clipboard-check"></i> Student Attendance Management</h1>
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="classes.html"><i class="fas fa-school"></i> Classes</a>
+            <a href="subjects.html"><i class="fas fa-book"></i> Subjects</a>
+            <a href="announcements.html"><i class="fas fa-bullhorn"></i> Announcements</a>
+            <a href="teacher-schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+            <a href="grades.html"><i class="fas fa-graduation-cap"></i> Grades</a>
+            <a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a>
+            <a href="class-reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+            <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </nav>
+    </header>
+    <main>
+        <section id="attendance-management">
+            <h2>Mark Student Attendance</h2>
+            <form id="attendance-form">
+                <div class="form-group">
+                    <label for="attendance-class">Select Class:</label>
+                    <select id="attendance-class" required>
+                        <option value="">Select Class</option>
+                        <!-- Classes will be populated here -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="attendance-student">Select Student:</label>
+                    <select id="attendance-student" required>
+                        <option value="">Select Student</option>
+                        <!-- Students will be populated here -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="attendance-status">Attendance Status:</label>
+                    <select id="attendance-status" required>
+                        <option value="">Select Status</option>
+                        <option value="present">Hadir (Present)</option>
+                        <option value="absent">Absent</option>
+                        <option value="sick">Sakit (Sick)</option>
+                    </select>
+                </div>
+                <button type="submit">Mark Attendance</button>
+            </form>
+        </section>
+        <section id="attendance-overview">
+            <h2>Attendance Overview</h2>
+            <div class="form-group">
+                <label for="overview-class">Filter by Class:</label>
+                <select id="overview-class">
+                    <option value="">All Classes</option>
+                    <!-- Classes will be populated here -->
+                </select>
+            </div>
+            <table id="attendance-table">
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Class</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Attendance records will be populated here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

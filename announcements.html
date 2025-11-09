@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-bullhorn"></i> School Announcements</h1>
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="classes.html"><i class="fas fa-school"></i> Classes</a>
+            <a href="subjects.html"><i class="fas fa-book"></i> Subjects</a>
+            <a href="announcements.html"><i class="fas fa-bullhorn"></i> Announcements</a>
+            <a href="teacher-schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+            <a href="grades.html"><i class="fas fa-graduation-cap"></i> Grades</a>
+            <a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a>
+            <a href="class-reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+            <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card" id="add-announcement">
+            <h2>Add Announcement</h2>
+            <form id="add-announcement-form">
+                <label for="announcement-title">Title:</label>
+                <input type="text" id="announcement-title" required>
+                <label for="announcement-content">Content:</label>
+                <textarea id="announcement-content" rows="5" required></textarea>
+                <label for="announcement-priority">Priority:</label>
+                <select id="announcement-priority">
+                    <option value="normal">Normal</option>
+                    <option value="important">Important</option>
+                    <option value="urgent">Urgent</option>
+                </select>
+                <button type="submit">Add Announcement</button>
+            </form>
+        </div>
+        <div class="card" id="announcements-list">
+            <h2>Recent Announcements</h2>
+            <div id="announcements-container">
+                <!-- Announcements will be populated here -->
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

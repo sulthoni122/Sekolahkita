@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Subjects</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-book"></i> Manage Subjects</h1>
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="classes.html"><i class="fas fa-school"></i> Classes</a>
+            <a href="subjects.html"><i class="fas fa-book"></i> Subjects</a>
+            <a href="announcements.html"><i class="fas fa-bullhorn"></i> Announcements</a>
+            <a href="teacher-schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+            <a href="grades.html"><i class="fas fa-graduation-cap"></i> Grades</a>
+            <a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a>
+            <a href="class-reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+            <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card" id="add-subject">
+            <h2>Add Subject</h2>
+            <form id="add-subject-form">
+                <label for="subject-name">Subject Name:</label>
+                <input type="text" id="subject-name" required>
+                <label for="subject-description">Description:</label>
+                <textarea id="subject-description" rows="3"></textarea>
+                <button type="submit">Add Subject</button>
+            </form>
+        </div>
+        <div class="card" id="subjects-list">
+            <h2>Subjects List</h2>
+            <table id="subjects-table">
+                <thead>
+                    <tr>
+                        <th>Subject Name</th>
+                        <th>Description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Subjects will be populated here -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

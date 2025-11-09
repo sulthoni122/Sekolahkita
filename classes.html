@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Classes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-school"></i> Manage Classes</h1>
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="classes.html"><i class="fas fa-school"></i> Classes</a>
+            <a href="subjects.html"><i class="fas fa-book"></i> Subjects</a>
+            <a href="announcements.html"><i class="fas fa-bullhorn"></i> Announcements</a>
+            <a href="teacher-schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+            <a href="grades.html"><i class="fas fa-graduation-cap"></i> Grades</a>
+            <a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a>
+            <a href="class-reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+            <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card" id="add-class">
+            <h2>Add Class</h2>
+            <form id="add-class-form">
+                <label for="class-name">Class Name:</label>
+                <input type="text" id="class-name" required>
+                <label for="class-grade">Grade Level:</label>
+                <input type="text" id="class-grade" placeholder="e.g., 10th Grade" required>
+                <button type="submit">Add Class</button>
+            </form>
+        </div>
+        <div class="card" id="classes-list">
+            <h2>Classes List</h2>
+            <table id="classes-table">
+                <thead>
+                    <tr>
+                        <th>Class Name</th>
+                        <th>Grade Level</th>
+                        <th>Students Count</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Classes will be populated here -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grades</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-graduation-cap"></i> Student Grades Management</h1>
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="classes.html"><i class="fas fa-school"></i> Classes</a>
+            <a href="subjects.html"><i class="fas fa-book"></i> Subjects</a>
+            <a href="announcements.html"><i class="fas fa-bullhorn"></i> Announcements</a>
+            <a href="teacher-schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+            <a href="grades.html"><i class="fas fa-graduation-cap"></i> Grades</a>
+            <a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a>
+            <a href="class-reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+            <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </nav>
+    </header>
+    <main>
+        <section id="grade-management">
+            <h2>Enter Student Grades</h2>
+            <form id="grade-form">
+                <div class="form-group">
+                    <label for="grade-class">Select Class:</label>
+                    <select id="grade-class" required>
+                        <option value="">Select Class</option>
+                        <!-- Classes will be populated here -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="grade-student">Select Student:</label>
+                    <select id="grade-student" required>
+                        <option value="">Select Student</option>
+                        <!-- Students will be populated here -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="grade-subject">Subject:</label>
+                    <select id="grade-subject" required>
+                        <option value="">Select Subject</option>
+                        <!-- Subjects will be populated here -->
+                    </select>
+                </div>
+                <div class="grade-inputs">
+                    <div class="form-group">
+                        <label for="attendance-grade">Attendance (0-100):</label>
+                        <input type="number" id="attendance-grade" min="0" max="100" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="activity-grade">Activity (0-100):</label>
+                        <input type="number" id="activity-grade" min="0" max="100" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="cleanliness-grade">Cleanliness (0-100):</label>
+                        <input type="number" id="cleanliness-grade" min="0" max="100" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="assignment-grade">Assignment (0-100):</label>
+                        <input type="number" id="assignment-grade" min="0" max="100" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="mid-grade">Mid Exam (0-100):</label>
+                        <input type="number" id="mid-grade" min="0" max="100" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="final-grade">Final Exam (0-100):</label>
+                        <input type="number" id="final-grade" min="0" max="100" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="remedial-grade">Remedial (0-100):</label>
+                        <input type="number" id="remedial-grade" min="0" max="100" placeholder="0">
+                    </div>
+                </div>
+                <div class="grade-summary">
+                    <p><strong>Average Grade: <span id="average-grade">0</span></strong></p>
+                </div>
+                <button type="submit">Save Grades</button>
+            </form>
+        </section>
+        <section id="grades-list">
+            <h2>Student Grades Overview</h2>
+            <table id="grades-table">
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Subject</th>
+                        <th>Attendance</th>
+                        <th>Activity</th>
+                        <th>Cleanliness</th>
+                        <th>Assignment</th>
+                        <th>Mid Exam</th>
+                        <th>Final Exam</th>
+                        <th>Remedial</th>
+                        <th>Average</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Grades will be populated here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

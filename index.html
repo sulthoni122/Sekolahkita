@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-tachometer-alt"></i> Student Management Dashboard</h1>
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="classes.html"><i class="fas fa-school"></i> Classes</a>
+            <a href="subjects.html"><i class="fas fa-book"></i> Subjects</a>
+            <a href="announcements.html"><i class="fas fa-bullhorn"></i> Announcements</a>
+            <a href="teacher-schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+            <a href="grades.html"><i class="fas fa-graduation-cap"></i> Grades</a>
+            <a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a>
+            <a href="class-reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+            <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card" id="dashboard">
+            <h2>Welcome to the Student Management App</h2>
+            <p>Manage student grades and attendance efficiently, just like Sekolah Kita.</p>
+            <div class="stats">
+                <div class="stat">
+                    <h3>Total Students</h3>
+                    <p id="total-students">0</p>
+                </div>
+                <div class="stat">
+                    <h3>Attendance Rate</h3>
+                    <p id="attendance-rate">0%</p>
+                </div>
+                <div class="stat">
+                    <h3>Classes</h3>
+                    <p id="total-classes">0</p>
+                </div>
+                <div class="stat">
+                    <h3>Subjects</h3>
+                    <p id="total-subjects">0</p>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <h2>Recent Announcements</h2>
+            <div id="announcements-list">
+                <div class="announcement">
+                    <strong>Welcome to the new school year!</strong>
+                    <p>All students are expected to attend orientation on Monday.</p>
+                </div>
+                <div class="announcement">
+                    <strong>Parent-Teacher Meeting</strong>
+                    <p>Scheduled for next Friday at 2 PM. Please confirm attendance.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

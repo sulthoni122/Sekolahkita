@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Backup & Restore</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-database"></i> Data Backup & Restore</h1>
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Dashboard</a>
+            <a href="students.html"><i class="fas fa-users"></i> Students</a>
+            <a href="classes.html"><i class="fas fa-school"></i> Classes</a>
+            <a href="subjects.html"><i class="fas fa-book"></i> Subjects</a>
+            <a href="announcements.html"><i class="fas fa-bullhorn"></i> Announcements</a>
+            <a href="teacher-schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+            <a href="grades.html"><i class="fas fa-graduation-cap"></i> Grades</a>
+            <a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a>
+            <a href="class-reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+            <a href="backup.html"><i class="fas fa-database"></i> Backup</a>
+            <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </nav>
+    </header>
+    <main>
+        <section id="backup-section">
+            <h2>Create Backup</h2>
+            <div class="backup-options">
+                <button onclick="createBackup('json')" class="btn-primary">
+                    <i class="fas fa-download"></i> Export as JSON
+                </button>
+                <button onclick="createBackup('csv')" class="btn-primary">
+                    <i class="fas fa-file-csv"></i> Export as CSV
+                </button>
+                <button onclick="createBackup('excel')" class="btn-primary">
+                    <i class="fas fa-file-excel"></i> Export as Excel
+                </button>
+            </div>
+            <div class="auto-backup">
+                <h3>Auto Backup Settings</h3>
+                <label>
+                    <input type="checkbox" id="auto-backup-enabled" onchange="toggleAutoBackup()">
+                    Enable automatic daily backup
+                </label>
+                <p id="last-backup">Last backup: Never</p>
+            </div>
+        </section>
+
+        <section id="restore-section">
+            <h2>Restore Data</h2>
+            <div class="restore-options">
+                <input type="file" id="restore-file" accept=".json,.csv,.xlsx" style="display: none;">
+                <button onclick="document.getElementById('restore-file').click()" class="btn-secondary">
+                    <i class="fas fa-upload"></i> Select File to Restore
+                </button>
+                <span id="selected-file">No file selected</span>
+                <button onclick="restoreData()" class="btn-warning" id="restore-btn" disabled>
+                    <i class="fas fa-undo"></i> Restore Data
+                </button>
+            </div>
+            <div class="restore-warning">
+                <p><strong>⚠️ Warning:</strong> Restoring data will overwrite all current data. Make sure to create a backup first!</p>
+            </div>
+        </section>
+
+        <section id="backup-history">
+            <h2>Backup History</h2>
+            <div id="backup-list">
+                <p>No backups found.</p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
